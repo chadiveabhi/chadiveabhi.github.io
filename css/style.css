@@ -32,7 +32,7 @@ background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../imag
     background-attachment: fixed;
     /* Resizes the background image to cover the entire container */
     background-size: cover;
-    font-family: Futura, Verdana, sans-serif;
+    font-family: 'Inter', Futura, Verdana, sans-serif;
     line-height: 1.5;
     font-size: 18px;
     display: flex;
